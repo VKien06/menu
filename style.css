@@ -1,0 +1,54 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    color: white;
+    text-align: center;
+}
+body{
+    height: 100vh;
+    background: #ccc9c9;
+}
+.logo{
+    font-family: "Mozilla Headline", sans-serif;
+    font-weight: bold;
+    font-size: 40px;
+    padding: 0 30px;
+}
+.nav-container{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: #333;
+}
+.navbar ul.hu{
+    display: flex;
+}
+li{
+    list-style: none;
+}
+li a{
+    display: block;
+    text-decoration: none;
+    padding: 0 10px;
+    font-size: 20px;
+    row-gap: 20px;
+    border-radius: 4px;
+}
+
+.dropdown ul{
+    position: absolute;
+    opacity: 0;
+    border-radius: 4px;
+    pointer-events: auto;
+    background: #333;
+}
+.dropdown ul li{
+    padding: 4px 0;
+}
+a:hover{
+    background: #444;
+}
+.dropdown:hover ul{
+    opacity: 1;
+}
